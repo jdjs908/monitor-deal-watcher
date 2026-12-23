@@ -1,9 +1,4 @@
 {
-  "sd-20275494": {
-    "price": 129.99,
-    "title": "Sansui 27\" Curved WQHD VA 200Hz Adaptive-Sync Gaming Monitor (Black) $129.99 + Free Shipping",
-    "t": 1794157944.5991518
-  },
   "sd-20276418": {
     "price": 170.0,
     "title": "27\" Acer Nitro 1440p QHD IPS 240Hz Gaming Monitor (XV272U W2bmiiprx) $170 or less + Free Shipping",
@@ -308,5 +303,10 @@
     "price": 149.0,
     "title": "Samsung 27\u201d Odyssey G5 G53F 1440p 200Hz IPS Gaming Monitor $149",
     "t": 1797612598.0035954
+  },
+  "sd-20579367": {
+    "price": 139.98,
+    "title": "INNOCN 27\" QHD 2560 x 1440P 144Hz USB C Monitor, 1ms Display, White -CB27Q1 $139.98",
+    "t": 1798062855.8180714
   }
 }
